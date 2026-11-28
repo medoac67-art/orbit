@@ -1,0 +1,6 @@
+{
+  "name": "orbit",
+  "version": "0.1.0",
+  "description": "Console-style frontend for emulators",
+  "dependencies": [ "sdl2" ]
+}

@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "platforms": [
+    {
+      "id": "ps1", "name": "PlayStation",
+      "extensions": ["cue", "chd", "pbp", "iso", "m3u"],
+      "romDir": "",
+      "emulator": { "path": "", "args": ["-fullscreen", "--", "{rom}"],
+                    "presets": { "low": [], "mid": [], "high": [] } }
+    },
+    {
+      "id": "ps2", "name": "PlayStation 2",
+      "extensions": ["iso", "chd", "cso"],
+      "romDir": "",
+      "emulator": { "path": "", "args": ["-batch", "-fullscreen", "--", "{rom}"],
+                    "presets": { "low": [], "mid": [], "high": [] } }
+    },
+    {
+      "id": "xbox", "name": "Xbox",
+      "extensions": ["iso"],
+      "romDir": "",
+      "emulator": { "path": "", "args": ["-full-screen", "-dvd_path", "{rom}"],
+                    "presets": { "low": [], "mid": [], "high": [] } }
+    },
+    {
+      "id": "xbox360", "name": "Xbox 360",
+      "extensions": ["iso", "xex", "zar"],
+      "romDir": "",
+      "emulator": { "path": "", "args": ["--fullscreen=true", "{rom}"],
+                    "presets": { "low": [], "mid": [], "high": [] } }
+    },
+    {
+      "id": "ps3", "name": "PlayStation 3",
+      "extensions": ["iso"],
+      "romDir": "",
+      "emulator": { "path": "", "args": ["--no-gui", "{rom}"],
+                    "presets": { "low": [], "mid": [], "high": [] } }
+    }
+  ]
+}
